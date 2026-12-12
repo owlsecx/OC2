@@ -7,7 +7,7 @@ import (
 
 const (
 	appName    = "OC2"
-	appVersion = "1.0.1"
+	appVersion = "1.0"
 	appAuthor  = "khaled.s.haddad"
 	appWebsite = "owlsec.org"
 	appTagline = "Command-and-Control Framework Detector"
